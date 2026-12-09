@@ -318,5 +318,5 @@ Powers up fire moves.
 Placeholder
 Burns the attacker upon\ntaking damage.
 Halves the damage from\ncontact moves.
-Lowers the foe's\nSp. Atk stat.
+Lowers the foe’s\nSp. Atk stat.
 Increases HP recovered\nwith draining moves.
