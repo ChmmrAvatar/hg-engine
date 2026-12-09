@@ -428,13 +428,13 @@ int UNUSED SwitchInAbilityCheck(void *bw, struct BattleStruct *sp)
                     }
                 }
 
-                // Siphon
+                // Stifle
                 {
-                    if ((sp->battlemon[client_no].ability_activated_flag == 0) && (sp->battlemon[client_no].hp) && (GetBattlerAbility(sp, client_no) == ABILITY_SIPHON)) {
+                    if ((sp->battlemon[client_no].ability_activated_flag == 0) && (sp->battlemon[client_no].hp) && (GetBattlerAbility(sp, client_no) == ABILITY_STIFLE)) {
                         // mark intimidate as having activated if it can regardless of if it does so that abilities that suppress it don't suddenly let it activate once they disappear
                         sp->battlemon[client_no].ability_activated_flag = 1;
                         sp->battlerIdTemp = client_no;
-                        scriptnum = BATTLE_SUBSCRIPT_SIPHON;
+                        scriptnum = BATTLE_SUBSCRIPT_STIFLE;
                         ret = SWITCH_IN_CHECK_MOVE_SCRIPT;
                         break;
                     }
