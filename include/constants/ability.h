@@ -334,6 +334,10 @@
 #define ABILITY_SPICY_SPRAY      318
 #define ABILITY_AURA_GUARD       319
 
-#define NUM_ABILITIES ABILITY_AURA_GUARD + 1
+//custom
+#define ABILITY_STIFLE           320
+#define ABILITY_SIPHON           321
+
+#define NUM_ABILITIES ABILITY_AURA_GUARD + 3
 
 #endif
