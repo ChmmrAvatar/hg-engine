@@ -11475,7 +11475,7 @@ const SpeciesDataEntry sSpeciesData[MAX_SPECIES_INCLUDING_FORMS + 1] = {
                 .spDefense = 48,
                 .speed = 48,
             },
-            .types = { TYPE_PSYCHIC, TYPE_PSYCHIC },
+            .types = { TYPE_FAIRY, TYPE_DRAGON },
             .catchRate = 225,
             .baseExpRewardPadding = 0,
             .evYields = {
